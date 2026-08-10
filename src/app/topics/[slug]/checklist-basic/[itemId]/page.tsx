@@ -21,83 +21,17 @@ export default async function ItemDetailPage({ params }: { params: Promise<{ slu
   const hasNext = index < checklistItems.length - 1;
 
   let markdownContent = null;
-  if (index === 0) {
-    try {
-      const filePath = path.join(process.cwd(), "Vector_Spaces_Report.md");
+  try {
+    const foldersMapPath = path.join(process.cwd(), "src", "content", "computer-vision-basic", "folders.json");
+    const foldersList = JSON.parse(await fs.readFile(foldersMapPath, "utf-8"));
+    
+    if (index >= 0 && index < foldersList.length) {
+      const folderName = foldersList[index];
+      const filePath = path.join(process.cwd(), "src", "content", "computer-vision-basic", folderName, "docs", "en.md");
       markdownContent = await fs.readFile(filePath, "utf-8");
-    } catch (e) {
-      console.error("Failed to load markdown", e);
     }
-  } else if (index === 1) {
-    try {
-      const filePath = path.join(process.cwd(), "Subspaces_Span_Dimension_Report.md");
-      markdownContent = await fs.readFile(filePath, "utf-8");
-    } catch (e) {
-      console.error("Failed to load markdown", e);
-    }
-  } else if (index === 2) {
-    try {
-      const filePath = path.join(process.cwd(), "Inner_Products_Geometric_Projection_Report.md");
-      markdownContent = await fs.readFile(filePath, "utf-8");
-    } catch (e) {
-      console.error("Failed to load markdown", e);
-    }
-  } else if (index === 3) {
-    try {
-      const filePath = path.join(process.cwd(), "Cross_Products_Skew_Symmetric_Wedge_Report.md");
-      markdownContent = await fs.readFile(filePath, "utf-8");
-    } catch (e) {
-      console.error("Failed to load markdown", e);
-    }
-  } else if (index === 114) {
-    try {
-      const filePath = path.join(process.cwd(), "Image_Bit_Depth_Report_Refined.md");
-      markdownContent = await fs.readFile(filePath, "utf-8");
-    } catch (e) {
-      console.error("Failed to load markdown", e);
-    }
-  } else if (index === 115) {
-    try {
-      const filePath = path.join(process.cwd(), "Color_Spaces_Report.md");
-      markdownContent = await fs.readFile(filePath, "utf-8");
-    } catch (e) {
-      console.error("Failed to load markdown", e);
-    }
-  } else if (index === 116) {
-    try {
-      const filePath = path.join(process.cwd(), "Color_Space_Conversions_Report.md");
-      markdownContent = await fs.readFile(filePath, "utf-8");
-    } catch (e) {
-      console.error("Failed to load markdown", e);
-    }
-  } else if (index === 117) {
-    try {
-      const filePath = path.join(process.cwd(), "Intensity_Histograms_PMF_Report.md");
-      markdownContent = await fs.readFile(filePath, "utf-8");
-    } catch (e) {
-      console.error("Failed to load markdown", e);
-    }
-  } else if (index === 118) {
-    try {
-      const filePath = path.join(process.cwd(), "Contrast_Stretching_Gamma_Correction_Report.md");
-      markdownContent = await fs.readFile(filePath, "utf-8");
-    } catch (e) {
-      console.error("Failed to load markdown", e);
-    }
-  } else if (index === 119) {
-    try {
-      const filePath = path.join(process.cwd(), "Histogram_Equalization_Report.md");
-      markdownContent = await fs.readFile(filePath, "utf-8");
-    } catch (e) {
-      console.error("Failed to load markdown", e);
-    }
-  } else if (index === 120) {
-    try {
-      const filePath = path.join(process.cwd(), "CLAHE_Report.md");
-      markdownContent = await fs.readFile(filePath, "utf-8");
-    } catch (e) {
-      console.error("Failed to load markdown", e);
-    }
+  } catch (e) {
+    console.error("Failed to load markdown from new structure", e);
   }
 
   let mainContent = markdownContent;
