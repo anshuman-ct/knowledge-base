@@ -9,11 +9,22 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@huggingface/transformers": "^4.2.0",
+    "@tailwindcss/typography": "^0.5.20",
     "clsx": "^2.1.1",
+    "github-slugger": "^2.0.0",
+    "katex": "^0.18.1",
+    "kokoro-js": "^1.2.1",
     "lucide-react": "^1.26.0",
     "next": "16.2.11",
+    "next-themes": "^0.4.6",
     "react": "19.2.4",
     "react-dom": "19.2.4",
+    "react-markdown": "^10.1.0",
+    "rehype-katex": "^7.0.1",
+    "rehype-slug": "^6.0.0",
+    "remark-gfm": "^4.0.1",
+    "remark-math": "^6.0.0",
     "tailwind-merge": "^3.6.0"
   },
   "devDependencies": {

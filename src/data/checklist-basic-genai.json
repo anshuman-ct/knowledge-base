@@ -1,0 +1,27 @@
+{
+  "modules": [
+    {
+      "name": "Module 1: Transformers Deep Dive",
+      "start": 0,
+      "end": 17
+    }
+  ],
+  "items": [
+    "Why Transformers",
+    "Self Attention From Scratch",
+    "Multi Head Attention",
+    "Positional Encoding",
+    "Full Transformer",
+    "BERT Masked Language Modeling",
+    "GPT Causal Language Modeling",
+    "T5 BART Encoder Decoder",
+    "Vision Transformers",
+    "Audio Transformers Whisper",
+    "Mixture of Experts",
+    "KV Cache Flash Attention",
+    "Scaling Laws",
+    "Build a Transformer Capstone",
+    "Speculative Decoding",
+    "Checklist"
+  ]
+}

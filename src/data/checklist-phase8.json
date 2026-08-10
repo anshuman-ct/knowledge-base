@@ -1,0 +1,30 @@
+{
+  "modules": [
+    {
+      "name": "Module 1: Generative Models Deep Dive",
+      "start": 0,
+      "end": 19
+    }
+  ],
+  "items": [
+    "Generative Models Taxonomy & History",
+    "Autoencoders & VAEs",
+    "GANs: Generator & Discriminator",
+    "Conditional GANs & Pix2Pix",
+    "StyleGAN",
+    "Diffusion Models (DDPM) From Scratch",
+    "Latent Diffusion & Stable Diffusion",
+    "ControlNet, LoRA & Conditioning",
+    "Inpainting, Outpainting & Editing",
+    "Video Generation",
+    "Audio Generation",
+    "3D Generation",
+    "Flow Matching & Rectified Flows",
+    "Evaluation: FID & CLIP Score",
+    "Coming Soon (Topic 15)",
+    "Coming Soon (Topic 16)",
+    "Coming Soon (Topic 17)",
+    "Coming Soon (Topic 18)",
+    "Visual Autoregressive (VAR) Models"
+  ]
+}

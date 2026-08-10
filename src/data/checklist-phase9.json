@@ -1,0 +1,23 @@
+{
+  "modules": [
+    {
+      "name": "Module 1: Reinforcement Learning Deep Dive",
+      "start": 0,
+      "end": 11
+    }
+  ],
+  "items": [
+    "MDPs, States, Actions & Rewards",
+    "Dynamic Programming",
+    "Monte Carlo Methods",
+    "Q-Learning & SARSA",
+    "Deep Q-Networks (DQN)",
+    "Policy Gradients & REINFORCE",
+    "Actor-Critic (A2C, A3C)",
+    "Proximal Policy Optimization (PPO)",
+    "Reward Modeling & RLHF",
+    "Multi-Agent RL",
+    "Sim-to-Real Transfer",
+    "RL for Games"
+  ]
+}
